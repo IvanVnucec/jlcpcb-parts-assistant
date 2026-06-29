@@ -15,7 +15,7 @@ It uses an LLM (via OpenRouter) with carefully designed tools to perform **smart
 <summary>Find a 100nF 0603 capacitor with at least 100k stock</summary>
 
 ```shell
-OPENROUTER_API_KEY=sk-or-v1-... OPENROUTER_MODEL=deepseek/deepseek-v4-flash python jlcpcb_parts_assistant.py Find a 100nF 0603 capacitor with at least 100k stock
+OPENROUTER_API_KEY=sk-or-... OPENROUTER_MODEL=deepseek/deepseek-v4-flash python jlcpcb_parts_assistant.py Find a 100nF 0603 capacitor with at least 100k stock
 ```
 
 ```txt
@@ -114,7 +114,7 @@ All of these are 100nF ±10% X7R in 0603 package, with stock levels far exceedin
 <summary>Look for a 3.3V LDO in SOT-23-5 package</summary>
 
 ```shell
-OPENROUTER_API_KEY=sk-or-v1-... OPENROUTER_MODEL=deepseek/deepseek-v4-flash python jlcpcb_parts_assistant.py Look for a 3.3V LDO in SOT-23-5 package
+OPENROUTER_API_KEY=sk-or-... OPENROUTER_MODEL=deepseek/deepseek-v4-flash python jlcpcb_parts_assistant.py Look for a 3.3V LDO in SOT-23-5 package
 ```
 
 ```txt
@@ -272,7 +272,7 @@ Here are the best 3.3V fixed-output LDOs in SOT-23-5 package available at JLCPCB
 <summary>What are good alternatives to LM358?</summary>
 
 ```shell
-OPENROUTER_API_KEY=sk-or-v1-... OPENROUTER_MODEL=deepseek/deepseek-v4-flash python jlcpcb_parts_assistant.py What are good alternatives to LM358?
+OPENROUTER_API_KEY=sk-or-... OPENROUTER_MODEL=deepseek/deepseek-v4-flash python jlcpcb_parts_assistant.py What are good alternatives to LM358?
 ```
 
 ```txt
