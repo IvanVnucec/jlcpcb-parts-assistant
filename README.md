@@ -4,6 +4,8 @@
 
 It uses an LLM (via OpenRouter) with carefully designed tools to perform **smart parametric searches** on JLCPCB’s catalog — significantly better than simple keyword searches.
 
+https://github.com/user-attachments/assets/9a4fdb3d-c7d4-4110-834d-22e1bf9274c4
+
 ## Features
 
 - Natural language interface to find electronic parts
